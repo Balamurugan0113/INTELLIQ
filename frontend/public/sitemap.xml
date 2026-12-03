@@ -4,16 +4,11 @@
   <url>
     <loc>https://www.intelliq.co.in/</loc>
     <lastmod>2026-12-03</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>1.0</priority>
     <image:image>
       <image:loc>https://www.intelliq.co.in/og-image.png</image:loc>
-      <image:title>INTELLIQ — AIDS Association of INFO Institute of Engineering</image:title>
-      <image:caption>Department of Artificial Intelligence and Data Science Student Association at INFO Institute of Engineering, Coimbatore</image:caption>
     </image:image>
     <image:image>
       <image:loc>https://www.intelliq.co.in/favicon-512x512.png</image:loc>
-      <image:title>INTELLIQ Official Emblem</image:title>
     </image:image>
   </url>
 </urlset>
