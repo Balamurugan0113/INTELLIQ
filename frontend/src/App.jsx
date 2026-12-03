@@ -255,7 +255,7 @@ export default function App() {
           <Footer />
 
           {/* Global Overlays (Chatbot & Background Music) */}
-          <OverlayControls />
+          <OverlayControls apiBase={API_URL} />
 
           {/* Cross-subdomain real-time storage bridge */}
           {typeof window !== 'undefined' && !window.location.search.includes('bridge=1') && (

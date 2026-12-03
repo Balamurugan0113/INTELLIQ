@@ -3,14 +3,14 @@ import ChatbotUI from './ChatbotUI';
 import { FaRobot } from 'react-icons/fa';
 import './OverlayControls.css';
 
-export default function OverlayControls() {
+export default function OverlayControls({ apiBase = '' }) {
   const [chatOpen, setChatOpen] = useState(false);
 
   const toggleChat = () => setChatOpen(!chatOpen);
 
   return (
     <div className="overlay-chatbot-container">
-      <ChatbotUI open={chatOpen} onClose={() => setChatOpen(false)} />
+      <ChatbotUI open={chatOpen} onClose={() => setChatOpen(false)} apiBase={apiBase} />
       
       {/* 3D ANIMATED AI CHATBOT LOGO BUTTON (BOTTOM-LEFT CORNER) */}
       <div className="floating-buttons">
