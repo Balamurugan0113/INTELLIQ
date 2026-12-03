@@ -89,7 +89,7 @@ export default function Hero() {
 
           <div className="hero-pill">
             <span className="pill-dot" />
-            <span className="pill-text">AI &amp; DS ASSOCIATION</span>
+            <span className="pill-text">AI &amp; DS (AIDS) ASSOCIATION</span>
           </div>
         </div>
 
@@ -98,8 +98,7 @@ export default function Hero() {
 
         {/* Subtitle */}
         <p className="hero-sub">
-          A revolutionary student-built ecosystem where AI curiosity becomes innovation — from tiny
-          models to campus-scale breakthroughs.
+          The official AI &amp; DS (AIDS) student association of INFO Institute of Engineering, Coimbatore — where AI curiosity becomes real-world innovation.
         </p>
 
         {/* Icon Feature Row */}

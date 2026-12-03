@@ -35,7 +35,7 @@ export default function About() {
       {/* INTRO TEXT BOX */}
       <div className="about-intro-card glass-animated-panel">
         <p className="about-text">
-          <strong>INTELLIQ</strong> – Intelligence Learners and Leaders in AI &amp; Data Science is the student association of the Department of Artificial Intelligence and Data Science, focused on creating an interactive platform where students can learn, explore, collaborate, and grow beyond the classroom.
+          <strong>INTELLIQ</strong> – Intelligence Learners and Leaders in AI &amp; Data Science is the official student association (AIDS / AI &amp; DS Association) of the <strong>Department of Artificial Intelligence and Data Science</strong> at <strong>INFO Institute of Engineering, Coimbatore</strong>, focused on creating an interactive platform where students can learn, explore, collaborate, and grow beyond the classroom.
         </p>
 
         <p className="about-text">

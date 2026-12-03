@@ -17,7 +17,7 @@ export default function Footer() {
           />
           <div className="footer-brand-text">
             <span className="brand-name-yellow">INTELLIQ</span>
-            <span className="brand-tagline-sub">AI &amp; DS Association</span>
+            <span className="brand-tagline-sub">AI &amp; DS (AIDS) Association &bull; INFO Institute of Engineering</span>
           </div>
         </div>
 

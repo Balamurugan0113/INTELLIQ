@@ -1,24 +1,176 @@
 <!doctype html>
 <html lang="en">
   <head>
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+
+    <!-- Primary SEO Meta Tags -->
+    <title>INTELLIQ — AIDS Association of INFO Institute of Engineering (AI &amp; DS)</title>
     <meta
-      name="viewport"
-      content="width=device-width, initial-scale=1, maximum-scale=1, viewport-fit=cover"
+      name="title"
+      content="INTELLIQ — AIDS Association of INFO Institute of Engineering (AI & DS)"
     />
-    <title>INTELLIQ — Association of AI & DS</title>
-    <meta name="description" content="INTELLIQ — Where Intelligence Meets Ingenuity. AI & DS student-led association: workshops, talks, hackathons, and community projects." />
-    <meta property="og:title" content="INTELLIQ — Association of AI & DS" />
-    <meta property="og:description" content="Where Intelligence Meets Ingenuity." />
+    <meta
+      name="description"
+      content="INTELLIQ is the official AI & DS (AIDS) student association of the Department of Artificial Intelligence and Data Science at INFO Institute of Engineering, Kovilpalayam, Coimbatore. Explore workshops, INFEST symposium, RAG & Power BI sessions, student achievements, and leadership."
+    />
+    <meta
+      name="keywords"
+      content="INTELLIQ, AIDS association of INFO Institute of Engineering, AI & DS association INFO Institute of Engineering, AI&DS association IIE, Department of Artificial Intelligence and Data Science INFO Institute of Engineering, INFO Institute of Engineering Coimbatore AIDS, INFEST 2K26, INTELLIQ Coimbatore"
+    />
+    <meta name="author" content="INTELLIQ — Department of AI & DS, INFO Institute of Engineering" />
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
+    <meta name="theme-color" content="#05070e" />
+
+    <!-- Canonical URL -->
+    <link rel="canonical" href="https://www.intelliq.co.in/" />
+
+    <!-- Domain Site Icons (Google Search Favicon, Browser Tabs, Apple & Android) -->
+    <link rel="icon" href="/favicon.ico" sizes="48x48" />
+    <link rel="shortcut icon" href="/favicon.ico" />
+    <link rel="icon" type="image/png" sizes="48x48" href="/favicon-48x48.png" />
+    <link rel="icon" type="image/png" sizes="96x96" href="/favicon-96x96.png" />
+    <link rel="icon" type="image/png" sizes="192x192" href="/favicon-192x192.png" />
+    <link rel="icon" type="image/png" sizes="512x512" href="/favicon-512x512.png" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+    <link rel="manifest" href="/site.webmanifest" />
+
+    <!-- Open Graph / Social Sharing -->
     <meta property="og:type" content="website" />
-    <link rel="icon" href="frontend\src\assests\favicon.svg" />
+    <meta property="og:url" content="https://www.intelliq.co.in/" />
+    <meta property="og:site_name" content="INTELLIQ — AI & DS Association" />
+    <meta
+      property="og:title"
+      content="INTELLIQ — AIDS Association of INFO Institute of Engineering (AI & DS)"
+    />
+    <meta
+      property="og:description"
+      content="Official student association of the Department of Artificial Intelligence & Data Science (AIDS) at INFO Institute of Engineering, Coimbatore. Motto: Innovation Through Unity."
+    />
+    <meta property="og:image" content="https://www.intelliq.co.in/og-image.png" />
+    <meta property="og:image:type" content="image/png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="INTELLIQ — Department of AI & Data Science Association, INFO Institute of Engineering" />
+    <meta property="og:locale" content="en_IN" />
+
+    <!-- Twitter / X Cards -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:url" content="https://www.intelliq.co.in/" />
+    <meta
+      name="twitter:title"
+      content="INTELLIQ — AIDS Association of INFO Institute of Engineering"
+    />
+    <meta
+      name="twitter:description"
+      content="Department of Artificial Intelligence & Data Science (AI & DS / AIDS) Student Association at INFO Institute of Engineering, Coimbatore."
+    />
+    <meta name="twitter:image" content="https://www.intelliq.co.in/og-image.png" />
+
+    <!-- Google Search Structured Data (Site Name, Organization & Events) -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "WebSite",
+            "@id": "https://www.intelliq.co.in/#website",
+            "url": "https://www.intelliq.co.in/",
+            "name": "INTELLIQ — AI & DS Association",
+            "alternateName": [
+              "INTELLIQ",
+              "AIDS Association of INFO Institute of Engineering",
+              "AI & DS Association INFO Institute of Engineering"
+            ],
+            "inLanguage": "en-IN",
+            "publisher": {
+              "@id": "https://www.intelliq.co.in/#organization"
+            }
+          },
+          {
+            "@type": ["Organization", "EducationalOrganization"],
+            "@id": "https://www.intelliq.co.in/#organization",
+            "name": "INTELLIQ — AIDS Association of INFO Institute of Engineering",
+            "alternateName": [
+              "INTELLIQ",
+              "AI & DS Association",
+              "AIDS Association IIE",
+              "Department of Artificial Intelligence and Data Science Association"
+            ],
+            "url": "https://www.intelliq.co.in/",
+            "logo": {
+              "@type": "ImageObject",
+              "url": "https://www.intelliq.co.in/favicon-512x512.png",
+              "width": 512,
+              "height": 512
+            },
+            "image": "https://www.intelliq.co.in/og-image.png",
+            "email": "intelliqassociation@gmail.com",
+            "slogan": "Innovation Through Unity",
+            "description": "INTELLIQ (Intelligence Learners and Leaders in AI & Data Science) is the official student association of the Department of Artificial Intelligence and Data Science (AIDS / AI & DS) at INFO Institute of Engineering, Kovilpalayam, Coimbatore.",
+            "parentOrganization": {
+              "@type": "CollegeOrUniversity",
+              "name": "INFO Institute of Engineering",
+              "address": {
+                "@type": "PostalAddress",
+                "streetAddress": "Kovilpalayam",
+                "addressLocality": "Coimbatore",
+                "addressRegion": "Tamil Nadu",
+                "addressCountry": "IN"
+              }
+            },
+            "address": {
+              "@type": "PostalAddress",
+              "streetAddress": "INFO Institute of Engineering, Kovilpalayam",
+              "addressLocality": "Coimbatore",
+              "addressRegion": "Tamil Nadu",
+              "addressCountry": "IN"
+            },
+            "sameAs": [
+              "https://www.instagram.com/intelliq__info",
+              "https://linkedin.com/company/intelliq",
+              "https://github.com/Balamurugan0113/INTELLIQ"
+            ]
+          },
+          {
+            "@type": "WebPage",
+            "@id": "https://www.intelliq.co.in/#webpage",
+            "url": "https://www.intelliq.co.in/",
+            "name": "INTELLIQ — AIDS Association of INFO Institute of Engineering (AI & DS)",
+            "isPartOf": {
+              "@id": "https://www.intelliq.co.in/#website"
+            },
+            "about": {
+              "@id": "https://www.intelliq.co.in/#organization"
+            },
+            "primaryImageOfPage": {
+              "@type": "ImageObject",
+              "url": "https://www.intelliq.co.in/og-image.png"
+            }
+          }
+        ]
+      }
+    </script>
+
+    <!-- Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&display=swap" rel="stylesheet">
-    <script type="module" crossorigin src="/assets/index-CWKnuYzC.js"></script>
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&display=swap" rel="stylesheet" />
+    <script type="module" crossorigin src="/assets/index-Beh6vd11.js"></script>
     <link rel="stylesheet" crossorigin href="/assets/index-DhvTGHld.css">
   </head>
   <body>
-    <div id="root"></div>
+    <div id="root"></div>
+    <noscript>
+      <main>
+        <h1>INTELLIQ — AIDS Association of INFO Institute of Engineering (AI &amp; DS)</h1>
+        <p>
+          INTELLIQ (Intelligence Learners and Leaders in AI &amp; Data Science) is the official student association of the Department of Artificial Intelligence and Data Science (AIDS / AI &amp; DS) at INFO Institute of Engineering, Kovilpalayam, Coimbatore.
+        </p>
+        <p>
+          Motto: Innovation Through Unity. Explore workshops on Power BI, GitHub, RAG, RPA, UiPath, INFEST technical symposium, student achievements gallery, leadership coordinators, and contact details at intelliqassociation@gmail.com.
+        </p>
+      </main>
+    </noscript>
   </body>
 </html>

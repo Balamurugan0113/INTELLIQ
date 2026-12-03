@@ -148,8 +148,16 @@ export default function AdminConsole({ onExitToSite }) {
   const [urlPreviewDimensions, setUrlPreviewDimensions] = useState(null);
   const [urlPreviewSuitability, setUrlPreviewSuitability] = useState(null);
 
-  // Subscribe to live reactive updates and cross-domain synchronization
+  // Prevent search engines from indexing hidden admin views & subscribe to live updates
   useEffect(() => {
+    if (typeof document !== 'undefined') {
+      document.title = 'INTELLIQ Admin Console';
+      const robotsMeta = document.querySelector('meta[name="robots"]');
+      if (robotsMeta) {
+        robotsMeta.setAttribute('content', 'noindex, nofollow');
+      }
+    }
+
     const unsubscribeSync = initCrossDomainSync();
     const unsubscribeData = subscribeData(() => {
       setEvents(getEvents());
